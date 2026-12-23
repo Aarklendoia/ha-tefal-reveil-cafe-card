@@ -7,7 +7,7 @@ import { jug, type Phase } from "./jug";
 import { styles } from "./styles";
 import "./editor";
 
-const VERSION = "0.0.0"; // x-release-please-version
+const VERSION = "0.1.0"; // x-release-please-version
 /** How often the auto-off countdown is redrawn between two readings. */
 const TICK_MS = 15_000;
 /** How long a done or failed action stays shown. */

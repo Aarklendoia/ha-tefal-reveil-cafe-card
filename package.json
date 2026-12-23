@@ -1,6 +1,6 @@
 {
   "name": "ha-tefal-reveil-cafe-card",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Lovelace card for the Tefal Réveil Café coffee maker (ha-tefal-reveil-cafe integration)",
   "type": "module",
   "main": "dist/tefal-reveil-cafe-card.js",
